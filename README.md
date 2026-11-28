@@ -7,6 +7,6 @@ Built for data pipelines and cron jobs where upstream exports silently change st
 ## Installation
 
 ```bash
-git clone [https://github.com/YOUR_USERNAME/schemadiff.git](https://github.com/puneetgoswami1/schemadiff.git)
+git clone (https://github.com/puneetgoswami1/schemadiff.git)
 cd schemadiff
 pip install -e .
