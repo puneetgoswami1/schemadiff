@@ -140,6 +140,7 @@ def compare_csv_files(
             b_col.inferred_type != "empty"
             and t_col.inferred_type != "empty"
             and b_col.inferred_type != t_col.inferred_type
+            and not (b_col.inferred_type == "int" and t_col.inferred_type == "float")
         ):
             report.type_changes[col] = (b_col.inferred_type, t_col.inferred_type)
 
